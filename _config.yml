@@ -1,0 +1,7 @@
+title: "區塊鏈自學課程：入門到專家"
+theme: minima
+markdown: kramdown
+url: https://www.zelythur.me
+baseurl: /chain-course
+plugins:
+  - jekyll-sitemap
