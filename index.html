@@ -141,7 +141,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
     <section aria-labelledby="hero-title" class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg items-stretch">
       <div class="lg:col-span-7 bg-surface border border-outline-variant rounded-xl p-gutter-lg md:p-gutter-xl shadow-sm flex flex-col justify-center gap-gutter-md">
         <span class="inline-flex items-center w-fit px-gutter-md py-gutter-xs rounded-full bg-pastel-peach text-on-pastel-peach font-label text-label-sm" data-design-text-token="label-sm">
-          免費自學 區塊鏈 課程 · 入門 16 + 基礎 56 + 中階 106 + 進階 86 + 專家 52
+          免費自學 區塊鏈 課程 · 入門 12 + 基礎 18 + 中階 18 + 進階 12 + 專家 12
         </span>
         <h1 id="hero-title" data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg" class="font-display text-display-lg-mobile md:text-display-lg text-on-surface text-balance break-words">
           區塊鏈 自學課程：基礎到專家
@@ -230,110 +230,9 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
       </div>
     </section>
 
-    <!-- Six Domains: 6 White Rounded Bento Cards -->
-    <section aria-labelledby="domains-heading" class="flex flex-col gap-gutter-md">
-      <div class="flex flex-wrap items-baseline justify-between gap-gutter-sm">
-        <h2 id="domains-heading" class="font-headline text-headline-lg text-on-surface" data-design-text-token="headline-lg">六大領域分類</h2>
-        <span class="font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm">基礎課程涵蓋全部六類</span>
-      </div>
-
-      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-gutter-md items-stretch">
-        <!-- Reverse -->
-        <a href="tracks/reverse.html" data-component-id="card-interactive-2" data-component-type="card" data-component-variant="interactive" class="bg-surface border border-outline-variant rounded-xl p-gutter-lg shadow-sm flex flex-col justify-between gap-gutter-md hover:border-primary hover:shadow-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary transition-colors duration-state-change">
-          <header class="flex items-center justify-between gap-gutter-sm">
-            <div class="flex items-center gap-gutter-sm">
-              <span class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-pastel-lavender text-on-pastel-lavender shrink-0">
-                <span class="material-symbols-outlined text-title-lg" aria-hidden="true">memory</span>
-              </span>
-              <h3 class="font-title text-title-lg text-primary" data-design-text-token="title-lg">Reverse</h3>
-            </div>
-            <span class="material-symbols-outlined text-outline" aria-hidden="true">arrow_forward</span>
-          </header>
-          <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">逆向工程與二進位分析，基礎到中階最完整。</p>
-        </a>
-
-        <!-- Web -->
-        <a href="tracks/web.html" data-component-id="card-interactive-2" data-component-type="card" data-component-variant="interactive" class="bg-surface border border-outline-variant rounded-xl p-gutter-lg shadow-sm flex flex-col justify-between gap-gutter-md hover:border-primary hover:shadow-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary transition-colors duration-state-change">
-          <header class="flex items-center justify-between gap-gutter-sm">
-            <div class="flex items-center gap-gutter-sm">
-              <span class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-pastel-blue text-on-pastel-blue shrink-0">
-                <span class="material-symbols-outlined text-title-lg" aria-hidden="true">language</span>
-              </span>
-              <h3 class="font-title text-title-lg text-primary" data-design-text-token="title-lg">Web</h3>
-            </div>
-            <span class="material-symbols-outlined text-outline" aria-hidden="true">arrow_forward</span>
-          </header>
-          <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">網頁安全與伺服器滲透。</p>
-        </a>
-
-        <!-- Pwn -->
-        <a href="tracks/pwn.html" data-component-id="card-interactive-2" data-component-type="card" data-component-variant="interactive" class="bg-surface border border-outline-variant rounded-xl p-gutter-lg shadow-sm flex flex-col justify-between gap-gutter-md hover:border-primary hover:shadow-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary transition-colors duration-state-change">
-          <header class="flex items-center justify-between gap-gutter-sm">
-            <div class="flex items-center gap-gutter-sm">
-              <span class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-pastel-peach text-on-pastel-peach shrink-0">
-                <span class="material-symbols-outlined text-title-lg" aria-hidden="true">bug_report</span>
-              </span>
-              <h3 class="font-title text-title-lg text-primary" data-design-text-token="title-lg">Pwn</h3>
-            </div>
-            <span class="material-symbols-outlined text-outline" aria-hidden="true">arrow_forward</span>
-          </header>
-          <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">記憶體安全與漏洞利用。</p>
-        </a>
-
-        <!-- Crypto -->
-        <a href="tracks/crypto.html" data-component-id="card-interactive-2" data-component-type="card" data-component-variant="interactive" class="bg-surface border border-outline-variant rounded-xl p-gutter-lg shadow-sm flex flex-col justify-between gap-gutter-md hover:border-primary hover:shadow-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary transition-colors duration-state-change">
-          <header class="flex items-center justify-between gap-gutter-sm">
-            <div class="flex items-center gap-gutter-sm">
-              <span class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-pastel-mint text-on-pastel-mint shrink-0">
-                <span class="material-symbols-outlined text-title-lg" aria-hidden="true">enhanced_encryption</span>
-              </span>
-              <h3 class="font-title text-title-lg text-on-surface" data-design-text-token="title-lg">Crypto</h3>
-            </div>
-            <span class="material-symbols-outlined text-outline" aria-hidden="true">arrow_forward</span>
-          </header>
-          <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">現代密碼學與數論實作。</p>
-        </a>
-
-        <!-- Forensics -->
-        <a href="tracks/forensics.html" data-component-id="card-interactive-2" data-component-type="card" data-component-variant="interactive" class="bg-surface border border-outline-variant rounded-xl p-gutter-lg shadow-sm flex flex-col justify-between gap-gutter-md hover:border-primary hover:shadow-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary transition-colors duration-state-change">
-          <header class="flex items-center justify-between gap-gutter-sm">
-            <div class="flex items-center gap-gutter-sm">
-              <span class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-pastel-blue text-on-pastel-blue shrink-0">
-                <span class="material-symbols-outlined text-title-lg" aria-hidden="true">troubleshoot</span>
-              </span>
-              <h3 class="font-title text-title-lg text-primary" data-design-text-token="title-lg">Forensics</h3>
-            </div>
-            <span class="material-symbols-outlined text-outline" aria-hidden="true">arrow_forward</span>
-          </header>
-          <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">數位鑑識與封包還原。</p>
-        </a>
-
-        <!-- Misc -->
-        <a href="tracks/misc.html" data-component-id="card-interactive-2" data-component-type="card" data-component-variant="interactive" class="bg-surface border border-outline-variant rounded-xl p-gutter-lg shadow-sm flex flex-col justify-between gap-gutter-md hover:border-primary hover:shadow-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary transition-colors duration-state-change">
-          <header class="flex items-center justify-between gap-gutter-sm">
-            <div class="flex items-center gap-gutter-sm">
-              <span class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-pastel-lavender text-on-pastel-lavender shrink-0">
-                <span class="material-symbols-outlined text-title-lg" aria-hidden="true">extension</span>
-              </span>
-              <h3 class="font-title text-title-lg text-on-surface" data-design-text-token="title-lg">Misc</h3>
-            </div>
-            <span class="material-symbols-outlined text-outline" aria-hidden="true">arrow_forward</span>
-          </header>
-          <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">編碼轉換與綜合實戰。</p>
-        </a>
-      </div>
-    </section>
 
   </main>
 
-<section class="max-w-6xl w-full mx-auto px-gutter-md md:px-gutter-lg pb-gutter-xl">
-  <div class="bg-surface border border-outline-variant rounded-xl p-gutter-lg shadow-sm flex flex-col gap-gutter-md">
-    <h2 class="font-headline text-headline-lg text-on-surface">OverTheWire Token 筆記</h2>
-    <p class="font-body text-body-md text-on-surface-variant">Bandit 等關卡密碼即時記錄，打字自動存，登入後同步（只有你自己看得到）。</p>
-    <textarea id="otw-notes" rows="8" placeholder="bandit0: ...&#10;bandit1: ..." class="w-full rounded-xl border border-outline-variant bg-surface-container-low p-gutter-md font-code text-body-md"></textarea>
-    <span id="otw-status" class="font-label text-label-sm text-on-surface-variant"></span>
-  </div>
-</section>
   <!-- Shared App Footer -->
   <footer class="bg-surface border-t border-outline-variant mt-section">
     <div class="max-w-6xl mx-auto px-gutter-md md:px-gutter-lg py-gutter-lg flex flex-col sm:flex-row items-center justify-between gap-gutter-md">
